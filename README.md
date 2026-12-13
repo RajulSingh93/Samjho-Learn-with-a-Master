@@ -30,8 +30,15 @@ sixth-grade student, with real-life examples and a quick quiz.
 
 With the default model (Claude Sonnet 5.5, $2 per million input tokens and $10 per million output), one answer usually costs about 1 to 3 US cents, more when you upload long PDFs. To make testing cheaper, change the model in the sidebar to `claude-haiku-5-5`. Set a monthly spend limit in the Anthropic console so you're never surprised.
 
+
 ## Known limits
 
 - Very messy handwriting or blurry photos may be partly unreadable; the Master will say which part it couldn't read.
 - Voice needs internet and isn't available for Punjabi and Odia yet.
 - Conversations reset when the page is refreshed (saving progress is in the roadmap).
+
+[Picture 1.pdf](https://github.com/user-attachments/files/36282328/Picture.1.pdf)
+[picture 2.pdf](https://github.com/user-attachments/files/36282329/picture.2.pdf)
+[Picture 3.pdf](https://github.com/user-attachments/files/36282330/Picture.3.pdf)
+
+
