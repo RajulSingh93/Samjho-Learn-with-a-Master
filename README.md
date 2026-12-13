@@ -15,25 +15,6 @@ sixth-grade student, with real-life examples and a quick quiz.
 - Optional: read the answer aloud in a male or female voice
 - Demo mode, so you can try the whole app without an API key
 
-## Run it on your computer (about 15 minutes, first time)
-
-1. **Install Python.** Download it from python.org (version 3.10 or newer). On Windows, tick "Add Python to PATH" during install.
-2. **Open a terminal in this folder.**
-   - Windows: open the folder, click the address bar, type `cmd`, press Enter.
-   - Mac: right-click the folder → Services → New Terminal at Folder.
-3. **Install the tools the app needs** (one time only):
-   ```
-   pip install -r requirements.txt
-   ```
-4. **Start the app:**
-   ```
-   streamlit run app.py
-   ```
-   Your browser opens the app. It starts in demo mode.
-5. **Turn on real AI answers.** Create a key at console.anthropic.com (add a small amount of credit, $5 is plenty for testing). Then either paste it into the sidebar under "AI key and model", or rename `.streamlit/secrets.toml.example` to `secrets.toml` and paste the key there.
-
-To stop the app, go to the terminal and press `Ctrl + C`.
-
 ## Which file does what
 
 | File | What it holds | Safe to edit without coding? |
@@ -44,13 +25,6 @@ To stop the app, go to the terminal and press `Ctrl + C`.
 | `voice.py` | Read-aloud feature | No need |
 | `app.py` | The screens and buttons | Small text changes |
 | `.streamlit/config.toml` | App colours | Yes |
-
-## Put it online for free
-
-1. Create a free GitHub account and upload this folder as a new repository (don't upload `secrets.toml`; the `.gitignore` file already blocks it).
-2. Go to share.streamlit.io, sign in with GitHub, choose the repository and `app.py`.
-3. In the app's Settings → Secrets, paste `ANTHROPIC_API_KEY = "your-key"`.
-4. You get a public link to show your professor and recruiters.
 
 ## Cost
 
