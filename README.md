@@ -37,8 +37,5 @@ With the default model (Claude Sonnet 5.5, $2 per million input tokens and $10 p
 - Voice needs internet and isn't available for Punjabi and Odia yet.
 - Conversations reset when the page is refreshed (saving progress is in the roadmap).
 
-[Picture 1.pdf](https://github.com/user-attachments/files/36282328/Picture.1.pdf)
-[picture 2.pdf](https://github.com/user-attachments/files/36282329/picture.2.pdf)
-[Picture 3.pdf](https://github.com/user-attachments/files/36282330/Picture.3.pdf)
 
 
